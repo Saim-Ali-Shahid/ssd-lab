@@ -1,0 +1,6 @@
+*.db
+__pycache__/
+.coverage
+shots/
+.scannerwork/
+venv/
