@@ -1,7 +1,6 @@
-# SSD Lab: Practicals 09 and 10
+# Secure Software Design & Development
 
-Secure Software Design (SSD) Lab, University of Wah.
-Group: NETRO_HAWKS | Supervisor: Miss Muniba Khan
+Author: Saim Ali Shahid
 
 A small Flask + SQLite student portal with two versions:
 
