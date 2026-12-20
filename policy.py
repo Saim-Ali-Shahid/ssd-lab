@@ -3,7 +3,7 @@
 def can_view_result(user_id, role, owner_id):
     if user_id is None:
         return False
-    if role == "admin":
+    if role in ("admin", "teacher"):
         return True
     return role == "student" and user_id == owner_id
 
